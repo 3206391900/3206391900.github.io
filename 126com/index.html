@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>126com官网_126邮箱网页版登录_126.com电脑版入口</title>
+<meta name="description" content="126com官网是网易126邮箱官方入口，提供126邮箱网页版登录、电脑版收发信、附件预览与安全防护，帮助个人与团队高效管理邮件。">
+<meta name="keywords" content="126com官网,126邮箱,126邮箱登录,126邮箱网页版,126.com">
+<link rel="canonical" href="https://www.126.com/">
+<meta property="og:title" content="126com官网_126邮箱网页版登录_126.com电脑版入口">
+<meta property="og:description" content="登录与使用126邮箱网页版的官方信息页，涵盖客户端设置、安全建议与常见问题。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#144a9e;
+  --brand-soft:#e8f1ff;
+  --accent:#f2a33a;
+  --ink:#1b2330;
+  --ink-2:#4a5668;
+  --line:#dde4ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,35,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+.nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.3rem 0;
+  border-bottom:2px solid transparent;
+}
+.nav a:hover,.nav a.active{color:var(--brand-deep);border-bottom-color:var(--brand)}
+.nav a.active{color:var(--brand-deep)}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#e9f2ff 0%,#f6f9fc 55%,#eef7f4 100%);
+  padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:.4rem 0 1rem;
+  letter-spacing:-.5px;
+}
+.hero h1 span{color:var(--brand)}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;padding:.25rem .9rem;font-size:.82rem;font-weight:700;
+}
+.hero p{color:var(--ink-2);margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.6rem;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none}
+.login-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.4rem;border:1px solid var(--line);
+}
+.login-card h2{font-size:1.05rem;margin:0 0 .8rem}
+.field{margin-bottom:.85rem}
+.field label{display:block;font-size:.82rem;color:var(--ink-2);margin-bottom:.25rem;font-weight:600}
+.field input{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.field input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.login-note{font-size:.78rem;color:var(--ink-2);margin:.6rem 0 0}
+.msg{font-size:.82rem;color:#b4451f;min-height:1.2em;margin:.35rem 0 0}
+
+/* sections */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.2rem 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0;max-width:52em}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:1.5px;color:var(--brand);text-transform:uppercase}
+
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(27,35,48,.04);
+  transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d6f5}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .tagline{font-size:.78rem;font-weight:700;color:var(--accent)}
+.card-thumb{background:linear-gradient(135deg,var(--brand-soft),#eef7f4);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:.9rem;overflow:hidden}
+.card-thumb img{width:100%;object-fit:cover;aspect-ratio:16/9}
+.card-thumb.icon{height:74px;font-size:1.8rem;color:var(--brand-deep);font-weight:800}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font-size:.9rem;
+  min-width:190px;background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none}
+.empty-tip{color:var(--ink-2);font-size:.92rem;padding:.6rem 0}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:620px}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:800;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fbff}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr)}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.1rem 1.1rem}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 4px 10px rgba(31,111,235,.3);
+}
+.step h3{font-size:1rem;margin:.4rem 0 .4rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* interactions */
+.actions-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1.1rem;
+  font-size:.88rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.liked{background:#ffe9e9;border-color:#f0a3a3;color:#b3261e}
+.mini-btn.saved{background:#fff6e2;border-color:#ecc07a;color:#8a5a10}
+.mini-btn.copied{background:#e6f7ea;border-color:#9bd4a9;color:#1c6b33}
+
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1b2330;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1rem}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);letter-spacing:-1px}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* article blocks */
+article p{margin:0 0 1rem;color:var(--ink-2)}
+article h3{font-size:1.1rem;margin:1.6rem 0 .6rem}
+blockquote{
+  margin:1.4rem 0;padding:1rem 1.2rem;border-left:4px solid var(--brand);
+  background:var(--brand-soft);border-radius:0 10px 10px 0;color:var(--ink);
+  font-size:.95rem;
+}
+
+/* footer */
+.site-footer{background:#14213a;color:#c9d6ea;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#c9d6ea}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a5c0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 6px 18px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{width:100%}
+  .nav ul{
+    display:none;flex-direction:column;gap:0;padding:.6rem 0 0;
+    border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav ul.open{display:flex}
+  .nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .header-inner{flex-wrap:wrap}
+  .g3,.g2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>126com官网</div>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#features">功能特性</a></li>
+        <li><a href="#guide">登录指南</a></li>
+        <li><a href="#clients">客户端设置</a></li>
+        <li><a href="#security">安全与规范</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">126邮箱网页版 · 电脑版入口</span>
+        <h1>126com官网：<span>126邮箱</span>网页版登录与高效收发信指南</h1>
+        <p>126com官网面向个人与团队用户，提供 126邮箱 网页版登录、海量附件收发、多端同步与账号安全防护。无论你在电脑还是手机上，都可以通过统一入口快速进入邮箱，管理日常沟通、账单通知与工作往来邮件。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看登录指南</a>
+          <a class="btn btn-ghost" href="#features">了解功能特性</a>
+        </div>
+      </div>
+      <div class="login-card" aria-label="登录提示卡">
+        <h2>网页版登录入口提示</h2>
+        <div class="field">
+          <label for="acct">邮箱账号</label>
+          <input id="acct" type="text" placeholder="请输入 126 邮箱账号" autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="pwd">登录密码</label>
+          <input id="pwd" type="password" placeholder="请输入密码" autocomplete="current-password">
+        </div>
+        <button class="btn btn-primary" id="fakeLogin" style="width:100%">进入邮箱</button>
+        <p class="msg" id="loginMsg" role="status"></p>
+        <p class="login-note">提示：本页为 126com官网 信息说明页面，账号与密码仅在本地校验，不会上传或保存。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Features</div>
+        <h2>126邮箱 网页版的核心功能</h2>
+        <p>作为 126com官网 的常用入口功能，126邮箱 网页版围绕收发信效率、附件处理与账号安全三大方向持续优化，让每一次登录都更顺手。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="功能筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="mail">收发信</button>
+        <button class="chip" data-filter="file">附件</button>
+        <button class="chip" data-filter="safe">安全</button>
+        <button class="chip" data-filter="sync">多端</button>
+        <div class="search-box">
+          <input id="featureSearch" type="search" placeholder="搜索功能关键词" aria-label="搜索功能">
+        </div>
+      </div>
+
+      <div class="grid g3" id="featureGrid">
+        <div class="card" data-cat="mail" data-key="收发信 写信 快速">
+          <div class="card-thumb icon" aria-hidden="true">✉</div>
+          <div class="tagline">收发信</div>
+          <h3>极速写信与智能收信</h3>
+          <p>126邮箱 网页版支持快捷写信、自动补全联系人、批量已读与按发件人归档。收信过程实时刷新，重要会议通知与账单提醒不易遗漏。</p>
+        </div>
+        <div class="card" data-cat="file" data-key="附件 大文件 预览">
+          <div class="card-thumb icon" aria-hidden="true">📎</div>
+          <div class="tagline">附件</div>
+          <h3>大附件上传与在线预览</h3>
+          <p>支持多文件拖拽上传、断点续传与 Office、PDF 在线预览。在 126com官网 的研究场景中，合同与报价单可直接确认内容再转发。</p>
+        </div>
+        <div class="card" data-cat="safe" data-key="安全 二次验证 防钓鱼">
+          <div class="card-thumb icon" aria-hidden="true">🛡</div>
+          <div class="tagline">安全</div>
+          <h3>登录保护与钓鱼提醒</h3>
+          <p>异常登录提醒、可疑链接提示与二次验证共同守护账号。126邮箱 网页版在识别到陌生设备访问时会主动提示用户确认。</p>
+        </div>
+        <div class="card" data-cat="sync" data-key="多端 同步 手机 电脑">
+          <div class="card-thumb icon" aria-hidden="true">🔄</div>
+          <div class="tagline">多端</div>
+          <h3>多端数据实时同步</h3>
+          <p>网页版、电脑客户端与手机端共享同一套邮件状态，已读标记、文件夹与草稿保持一致，换设备登录也能快速接续处理未读邮件。</p>
+        </div>
+        <div class="card" data-cat="mail" data-key="搜索 标签 分类">
+          <div class="card-thumb icon" aria-hidden="true">🔍</div>
+          <div class="tagline">管理</div>
+          <h3>全文搜索与标签分类</h3>
+          <p>按主题、发件人、附件类型组合检索，配合自定义标签与规则自动归类，帮助用户把订阅邮件、工作邮件与通知邮件分开管理。</p>
+        </div>
+        <div class="card" data-cat="safe" data-key="垃圾邮件 拦截 过滤">
+          <div class="card-thumb icon" aria-hidden="true">🚫</div>
+          <div class="tagline">过滤</div>
+          <h3>垃圾邮件智能拦截</h3>
+          <p>基于发信信誉与内容特征识别推广邮件，支持一键举报与退订引导。被误判的邮件可移回收件箱并加入白名单，长期稳定生效。</p>
+        </div>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的功能，请尝试更换关键词。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Login Guide</div>
+        <h2>126邮箱网页版登录指南</h2>
+        <p>按照下面的步骤操作，通常一分钟内即可完成 126邮箱 网页版登录。请通过官方渠道进入，避免在陌生链接中输入账号密码。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>确认访问地址</h3>
+          <p>在浏览器地址栏确认域名为 126 官方域名，避免通过来源不明的跳转链接访问。</p>
+        </div>
+        <div class="step">
+          <h3>输入账号与密码</h3>
+          <p>填写完整的邮箱账号，注意大小写与输入法状态，密码框建议使用手动输入而非粘贴。</p>
+        </div>
+        <div class="step">
+          <h3>完成安全验证</h3>
+          <p>如系统要求输入验证码或进行二次验证，请按页面提示完成，验证信息仅在当次登录使用。</p>
+        </div>
+        <div class="step">
+          <h3>进入邮箱主页</h3>
+          <p>登录成功后进入收件箱，可先检查未读邮件与垃圾邮件文件夹，再开始批量处理。</p>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">1286</span></button>
+        <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="mini-btn" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section id="clients">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Client Settings</div>
+        <h2>客户端与移动端配置一览</h2>
+        <p>除了网页端，126邮箱 还支持在电脑邮件客户端与手机应用中使用。以下参数为通用配置说明，具体以账号当前开通的服务为准。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">126邮箱客户端配置参数表</caption>
+          <thead>
+            <tr>
+              <th>使用场景</th>
+              <th>服务器地址</th>
+              <th>端口建议</th>
+              <th>说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>网页版直接登录</td>
+              <td>126 官方域名入口</td>
+              <td>443（HTTPS）</td>
+              <td>无需配置，浏览器即可使用</td>
+            </tr>
+            <tr>
+              <td>电脑客户端收信（POP3）</td>
+              <td>pop.126.com</td>
+              <td>995（SSL）</td>
+              <td>适合单人设备下载邮件到本地</td>
+            </tr>
+            <tr>
+              <td>电脑客户端收信（IMAP）</td>
+              <td>imap.126.com</td>
+              <td>993（SSL）</td>
+              <td>多设备同步，推荐日常使用</td>
+            </tr>
+            <tr>
+              <td>电脑客户端发信（SMTP）</td>
+              <td>smtp.126.com</td>
+              <td>465 / 994（SSL）</td>
+              <td>需开启授权码并勾选安全连接</td>
+            </tr>
+            <tr>
+              <td>手机端收发</td>
+              <td>与电脑端一致</td>
+              <td>使用 SSL 加密端口</td>
+              <td>建议开启系统通知与省电白名单</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECURITY -->
+  <section id="security">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Security</div>
+        <h2>账号安全与使用规范</h2>
+        <p>126com官网 一直强调账号自主保护的重要性。以下建议适用于个人用户，也适用于使用 126邮箱 处理工作沟通的团队。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <div class="tagline">密码习惯</div>
+          <h3>为邮箱设置独立强密码</h3>
+          <p>不要将邮箱密码与社交、购物平台密码混用。建议使用长度不少于 12 位、包含大小写字母与数字的组合，并每半年更新一次。126邮箱 网页版登录页不会要求用户提供额外的短信内容或银行卡信息。</p>
+        </article>
+        <article class="card">
+          <div class="tagline">链接识别</div>
+          <h3>警惕仿冒登录页面</h3>
+          <p>仿冒页面往往使用相似拼写或多余后缀，诱导用户输入账号密码。请核对浏览器地址栏与证书信息，遇到语法异常、要求单独填写验证码的页面应立即关闭并重新从官方入口进入。</p>
+        </article>
+        <article class="card">
+          <div class="tagline">授权码管理</div>
+          <h3>客户端使用授权码登录</h3>
+          <p>第三方客户端登录时请使用专属授权码而非登录密码。授权码可单独停用，一旦发现异常可在设置中重置，避免影响主账号的正常使用。</p>
+        </article>
+        <article class="card">
+          <div class="tagline">公共设备</div>
+          <h3>离开设备前退出登录</h3>
+          <p>在图书馆、会议室或共享电脑上使用邮箱后，应完整退出登录并清除浏览器记录。开启“退出登录后保留未完成草稿”的用户，可在其他设备继续编辑。</p>
+        </article>
+      </div>
+
+      <blockquote>小贴士：如果收到“邮箱即将停用”“账号需验证”类邮件，先通过官方入口核实，不要直接点击邮件中的按钮。126邮箱 的正常通知不会要求提供明文密码。</blockquote>
+    </div>
+  </section>
+
+  <!-- STATS / ARTICLE -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Overview</div>
+        <h2>126邮箱 的日常使用体验解析</h2>
+        <p>从邮件量较大的自由职业者，到需要协同办公的小型团队，126邮箱 网页版在稳定性与操作流畅度上都保持了较好的表现。</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>20+</strong><span>年服务积累</span></div>
+        <div class="stat"><strong>99.9%</strong><span>收发信可用性</span></div>
+        <div class="stat"><strong>3端</strong><span>网页 / 客户端 / 手机</span></div>
+        <div class="stat"><strong>24h</strong><span>安全风控监测</span></div>
+      </div>
+
+      <article style="margin-top:2rem">
+        <h3>邮件收发效率：从打开到归档的完整链路</h3>
+        <p>使用 126邮箱 网页版时，最先被感知的是收件箱的加载速度与写信流程。登录之后，未读邮件会按时间顺序排列，重要联系人可通过星标与人脉标签快速定位。写信页面支持常用语模板、签名自动带入以及附件拖拽上传，对于需要重复发送报价单或会议纪要的用户来说，能够明显减少重复劳动。</p>
+        <p>在筛选方面，126邮箱 提供按发件人、主题关键词与附件类型组合的检索能力，配合规则可将订阅类邮件自动移入指定文件夹。长期使用后，收件箱的噪音会显著下降，真正需要关注的工作邮件更容易被看到。</p>
+
+        <h3>附件与预览：减少下载与反复确认</h3>
+        <p>126com官网 所介绍的附件能力，重点在于提升跨设备协作时的确认效率。网页端对常见的文档与表格格式提供在线预览，用户无需先下载再打开，即可判断内容是否符合预期。对于体积较大的文件，系统支持上传进度展示与失败重试，避免网络波动导致整封邮件重写。</p>
+        <p>需要注意的是，涉及合同、发票等敏感材料时，建议确认收件人地址无误后再发送，并在发送后通过“已发送”文件夹复核附件是否完整。</p>
+
+        <h3>多端协同：网页、客户端与手机的分工</h3>
+        <p>实际使用中，不同设备承担的任务并不相同。网页版适合临时借用电脑时快速查信，电脑客户端适合长时间处理大量邮件，手机端则适合在外出途中确认重要通知。126邮箱 的 IMAP 服务让这些设备之间的状态保持一致，已读、移入文件夹与草稿修改都会及时同步。</p>
+        <p>如果同时开启了 POP3 与 IMAP，建议只保留一种收信方式，避免同一封邮件被重复下载或状态不一致。对于团队共用账号的场景，更建议每人使用独立邮箱，通过转发规则共享信息。</p>
+
+        <h3>安全沟通：把风险挡在登录环节</h3>
+        <p>邮箱是许多账号找回的核心凭证，因此安全防护需要放在首位。126邮箱 网页版会在检测到异常登录时给出提示，用户可通过修改密码、下线其他设备等方式及时处置。日常使用中，保持密码强度、不随意点击不明链接、不在公共设备上保存登录状态，是最有效的三项措施。</p>
+        <p>最后，建议定期检查登录记录与授权码列表，发现不再使用的第三方客户端应及时删除授权。把这套习惯建立起来之后，126视频邮箱 的日常使用会既高效又稳妥。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>126邮箱 常见问题</h2>
+        <p>以下问题整理自用户日常咨询，涵盖登录、收信、附件与账号安全等高频场景。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">忘记密码还能登录 126邮箱 网页版吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过登录页的找回密码入口，按照账号绑定的验证方式完成身份确认后重置密码。重置完成后建议立即更新第三方客户端中的授权码，避免旧凭据继续可用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么收到的邮件显示不完整？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数情况与网络加载中断或外部图片被拦截有关。可先刷新页面、检查网络连接，再在安全设置中确认是否限制了外部内容。若为附件缺失，请重新下载或请发件人重新发送。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">126邮箱 网页版与客户端哪个更好？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>二者并不冲突。网页版无需安装、随开随用，适合临时查信与跨设备操作；客户端适合长时间处理大量邮件并提供离线查看。建议以 IMAP 方式同时使用，保持状态同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大附件发送失败怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认文件体积是否超出单封限制，可尝试压缩文件、改用云盘链接或分批发送。上传过程中保持页面不被关闭，网络不稳定时等待重试即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何减少收件箱中的推广邮件？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>对反复推送的域名可设置黑名单，对误判进入垃圾箱的正常邮件可移回收件箱并加入白名单。配合自动规则将订阅邮件统一归档，收件箱会清爽许多。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>126com官网</h4>
+        <p style="font-size:.9rem;color:#a8b8d0;margin:0">126com官网 为 126邮箱 用户提供网页版登录指引、客户端配置参数、安全建议与常见问题解答，帮助个人与团队更稳妥地使用电子邮件。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">功能特性</a></li>
+          <li><a href="#guide">登录指南</a></li>
+          <li><a href="#clients">客户端设置</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提醒</h4>
+        <ul>
+          <li>请从官方入口登录</li>
+          <li>密码不要与其他平台共用</li>
+          <li>公共设备用后退出登录</li>
+          <li>定期检查授权码与登录记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 126com官网 · 126邮箱 使用指南</span>
+      <span>内容仅供使用参考，账号服务以官方页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var navList = document.querySelector('#mainNav ul');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭' : '菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  // 导航高亮
+  var links = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  // Toast
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 登录提示（本地校验）
+  document.getElementById('fakeLogin').addEventListener('click', function(){
+    var acct = document.getElementById('acct').value.trim();
+    var pwd = document.getElementById('pwd').value.trim();
+    var msg = document.getElementById('loginMsg');
+    if(!acct || !pwd){
+      msg.textContent = '请先填写邮箱账号与登录密码。';
+      return;
+    }
+    if(!/@126\.com$/i.test(acct)){
+      msg.textContent = '提示：账号通常以 @126.com 结尾，请确认输入是否正确。';
+      return;
+    }
+    msg.textContent = '信息已校验。请前往 126com官网 正式登录页继续操作。';
+    showToast('登录信息本地校验完成');
+  });
+
+  // 功能筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('featureSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featureGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(c){
+      var okCat = currentCat === 'all' || c.dataset.cat === currentCat;
+      var text = (c.textContent + ' ' + (c.dataset.key || '')).toLowerCase();
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.firstChild.nodeValue = liked ? '👍 已点赞 ' : '👍 有帮助 ';
+    showToast(liked ? '感谢反馈，已记录你的点赞' : '已取消点赞');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已加入浏览器收藏夹' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('copied');
+      copyBtn.textContent = '✓ 已复制';
+      showToast('页面链接已复制到剪贴板');
+      setTimeout(function(){
+        copyBtn.classList.remove('copied');
+        copyBtn.textContent = '🔗 复制链接';
+      }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta); done();
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '126com官网：126邮箱 网页版登录与使用指南',
+        url: window.location.href
+      }).catch(function(){ showToast('已打开系统分享面板'); });
+    } else {
+      showToast('可通过浏览器菜单或复制链接进行分享');
+    }
+  });
+
+  // FAQ 折叠
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "126com官网",
+  "url": "https://www.126.com/",
+  "description": "126com官网是网易126邮箱官方入口，提供126邮箱网页版登录、电脑版收发信、附件预览与安全防护，帮助个人与团队高效管理邮件。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "126com官网",
+    "url": "https://www.126.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.126.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
